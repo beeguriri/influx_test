@@ -1,0 +1,13 @@
+<!--<?xml version="1.0" encoding="UTF-8" ?>-->
+<!--<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">-->
+<!--<mapper namespace="org.example.influx_test.mapper.FluxV2Mapper">-->
+
+<!--    <select id="selectData" resultType="java.util.List">-->
+<!--        SELECT-->
+<!--            time,-->
+<!--            soc-->
+<!--        FROM "ess_raw"."ess_data"-->
+<!--        WHERE time > now() - interval 1 second-->
+<!--#         AND "your_tag_key" = #{tagValue}-->
+<!--    </select>-->
+<!--</mapper>-->
